@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excalibur – Politique de confidentialité / Privacy Policy</title>
+  <style>
+    body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1d2733; }
+    h1 { font-size: 1.6rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.6rem; }
+    hr { margin: 3rem 0; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+
+<p><a href="#en">English version below</a></p>
+
+<h1>Excalibur – Politique de confidentialité</h1>
+<p><em>Dernière mise à jour : 14 décembre 2026</em></p>
+
+<h2>1. Présentation</h2>
+<p>Excalibur est une extension Chrome qui ajoute des outils d’aide au traitement des tickets GLPI : réponses rapides, signatures, boutons de contenu, recherche de tickets hors horaires, copie d’informations et aide à l’affectation. Elle ne s’exécute que sur les instances GLPI ajoutées et autorisées par l’utilisateur.</p>
+
+<h2>2. Données enregistrées localement</h2>
+<p>Les données de configuration sont enregistrées dans le stockage local de Chrome (<code>chrome.storage.local</code>) sur l’appareil de l’utilisateur. Elles peuvent inclure :</p>
+<ul>
+  <li>les noms et adresses des instances GLPI ajoutées;</li>
+  <li>les réponses rapides, signatures, numéros, boutons personnalisés et préférences d’affichage;</li>
+  <li>l’adresse d’un fichier JSON partagé et une copie locale de ses données si cette fonction est activée.</li>
+</ul>
+<p>Ces données ne sont pas envoyées à l’éditeur d’Excalibur. Elles restent dans le profil Chrome jusqu’à leur suppression par l’utilisateur ou à la désinstallation de l’extension. Les exports sont déclenchés par l’utilisateur et enregistrés par le navigateur à l’emplacement qu’il choisit.</p>
+
+<h2>3. Données consultées dans GLPI</h2>
+<p>Sur les instances autorisées, Excalibur lit les éléments de la page nécessaires à ses fonctions. Cela peut inclure des informations de ticket et les coordonnées affichées par GLPI pour un demandeur. Ces données sont traitées dans le navigateur pour afficher les commandes de l’extension, préparer une réponse ou proposer la copie d’une coordonnée. Excalibur ne les enregistre pas dans son stockage local et ne les transmet pas à l’éditeur.</p>
+<p>Si l’utilisateur choisit « M’assigner », l’extension envoie à l’instance GLPI concernée une demande d’affectation du ticket à l’utilisateur connecté. Si l’utilisateur choisit de copier une coordonnée, celle-ci est écrite dans le presse-papiers du système.</p>
+<p>La fonction de capture HNO capture le tableau de résultats visible à la demande de l’utilisateur, le découpe dans le navigateur et le copie dans le presse-papiers. La capture n’est pas envoyée à l’éditeur ni enregistrée par Excalibur. Le presse-papiers est géré par le système et peut conserver son contenu jusqu’à ce qu’il soit remplacé.</p>
+
+<h2>4. Communications avec des services externes</h2>
+<ul>
+  <li><strong>Instance GLPI autorisée :</strong> les pages et fonctions de l’extension communiquent avec l’instance GLPI dans laquelle l’utilisateur travaille, notamment pour afficher ses données et, à sa demande, réaliser l’action d’affectation. L’instance et son administrateur appliquent leur propre politique de confidentialité.</li>
+  <li><strong>Fichier partagé facultatif :</strong> si l’utilisateur configure un lien OneDrive ou SharePoint, Excalibur télécharge le fichier JSON choisi lors de la synchronisation et périodiquement (environ toutes les 30 minutes). Le lien et les données téléchargées sont conservés localement dans Chrome. La requête est adressée au fournisseur du lien; si une authentification Microsoft est nécessaire, la session du navigateur peut être utilisée. Les règles de confidentialité de Microsoft s’appliquent à ce service.</li>
+</ul>
+<p>Excalibur n’utilise pas de publicité, d’outil d’analyse ou de suivi de navigation, et ne transmet pas les contenus de tickets à un serveur de l’éditeur. Aucun code distant n’est téléchargé ou exécuté. Le fichier partagé, lorsqu’il est utilisé, contient des données de configuration JSON et non du code.</p>
+<p>Les fournisseurs contactés reçoivent les informations techniques habituelles nécessaires à leurs requêtes, telles que l’adresse IP. Pour Microsoft, voir sa <a href="https://privacy.microsoft.com/privacystatement">déclaration de confidentialité</a>.</p>
+
+<h2>5. Permissions Chrome</h2>
+<ul>
+  <li><strong>Accès facultatif aux sites HTTP/HTTPS :</strong> demandé pour l’origine de chaque GLPI que l’utilisateur ajoute. L’accès à l’origine du fichier partagé est demandé uniquement si l’utilisateur configure cette fonction.</li>
+  <li><strong>Stockage :</strong> conserve localement les réponses, réglages et instances configurées.</li>
+  <li><strong>Scripting :</strong> enregistre les scripts nécessaires au fonctionnement d’Excalibur uniquement sur les GLPI autorisés.</li>
+  <li><strong>Onglet actif :</strong> permet de capturer le tableau visible lorsque l’utilisateur déclenche la fonction de capture.</li>
+  <li><strong>Alarmes :</strong> planifie la synchronisation périodique du fichier partagé, si elle est configurée.</li>
+  <li><strong>Presse-papiers :</strong> permet de copier les coordonnées ou la capture choisies par l’utilisateur.</li>
+  <li><strong>Stockage étendu :</strong> permet de conserver les réponses et configurations locales qui peuvent être volumineuses.</li>
+</ul>
+
+<h2>6. Partage et suppression</h2>
+<p>Excalibur ne vend pas les données et ne les partage pas avec l’éditeur ou des annonceurs. L’utilisateur peut supprimer une instance et ses données depuis les options, délier le fichier partagé, ou désinstaller l’extension pour supprimer les données locales. La suppression des données déjà exportées ou copiées dans le presse-papiers doit être effectuée par l’utilisateur dans l’emplacement concerné.</p>
+
+<h2>7. Contact</h2>
+<p>Pour toute question concernant cette politique : <a href="mailto:unreaz@gmail.com">unreaz@gmail.com</a>.</p>
+
+<hr id="en">
+
+<h1>Excalibur – Privacy Policy</h1>
+<p><em>Last updated: December 14, 2026</em></p>
+
+<h2>1. Overview</h2>
+<p>Excalibur is a Chrome extension that adds tools to help process GLPI tickets, including quick replies, signatures, content buttons, out-of-hours ticket search, information copying, and assignment assistance. It runs only on GLPI instances added and authorized by the user.</p>
+
+<h2>2. Data stored locally</h2>
+<p>Configuration data is stored in Chrome local storage (<code>chrome.storage.local</code>) on the user's device. This may include:</p>
+<ul>
+  <li>the names and addresses of added GLPI instances;</li>
+  <li>quick replies, signatures, phone numbers, custom buttons, and display preferences;</li>
+  <li>the address of a shared JSON file and a local copy of its data if that feature is enabled.</li>
+</ul>
+<p>This data is not sent to the Excalibur publisher. It remains in the Chrome profile until the user removes it or uninstalls the extension. Exports are initiated by the user and saved by the browser to the location they choose.</p>
+
+<h2>3. Data accessed on GLPI</h2>
+<p>On authorized instances, Excalibur reads page elements needed for its features. This may include ticket information and requester contact details displayed by GLPI. This data is processed in the browser to show extension controls, prepare a reply, or offer to copy a contact detail. Excalibur does not save it in its local storage or send it to the publisher.</p>
+<p>If the user selects “Assign to me”, the extension sends a request to the relevant GLPI instance to assign the ticket to the signed-in user. If the user chooses to copy a contact detail, that detail is written to the system clipboard.</p>
+<p>The out-of-hours capture feature captures the visible results table at the user's request, crops it in the browser, and copies it to the clipboard. The capture is not sent to the publisher or saved by Excalibur. The system manages the clipboard and may retain its contents until replaced.</p>
+
+<h2>4. Communications with external services</h2>
+<ul>
+  <li><strong>Authorized GLPI instance:</strong> extension pages and features communicate with the GLPI instance the user is working in, including to display its data and, at the user's request, perform the assignment action. The instance and its administrator apply their own privacy policy.</li>
+  <li><strong>Optional shared file:</strong> if the user configures a OneDrive or SharePoint link, Excalibur downloads the selected JSON file when synchronized and periodically (about every 30 minutes). The link and downloaded data are stored locally in Chrome. Requests go to the link provider; if Microsoft authentication is required, the browser session may be used. Microsoft's privacy terms apply to that service.</li>
+</ul>
+<p>Excalibur does not use advertising, analytics, or browsing tracking, and does not send ticket contents to a publisher-operated server. No remote code is downloaded or executed. When used, the shared file contains JSON configuration data, not code.</p>
+<p>Providers contacted receive standard technical information needed to handle requests, such as the IP address. For Microsoft, see its <a href="https://privacy.microsoft.com/privacystatement">Privacy Statement</a>.</p>
+
+<h2>5. Chrome permissions</h2>
+<ul>
+  <li><strong>Optional HTTP/HTTPS site access:</strong> requested for each GLPI origin the user adds. Access to the shared-file origin is requested only if the user configures that feature.</li>
+  <li><strong>Storage:</strong> stores replies, settings, and configured instances locally.</li>
+  <li><strong>Scripting:</strong> registers the scripts required by Excalibur only on authorized GLPI instances.</li>
+  <li><strong>Active tab:</strong> allows capture of the visible table when the user triggers the capture feature.</li>
+  <li><strong>Alarms:</strong> schedules periodic synchronization of the shared file, if configured.</li>
+  <li><strong>Clipboard:</strong> allows the user-selected contact details or capture to be copied.</li>
+  <li><strong>Extended storage:</strong> allows local replies and configurations that may be large to be stored.</li>
+</ul>
+
+<h2>6. Sharing and deletion</h2>
+<p>Excalibur does not sell data or share it with the publisher or advertisers. Users can remove an instance and its data in the options, unlink the shared file, or uninstall the extension to remove local data. Users must delete data already exported or copied to the clipboard from the relevant location.</p>
+
+<h2>7. Contact</h2>
+<p>For questions about this policy: <a href="mailto:unreaz@gmail.com">unreaz@gmail.com</a>.</p>
+
+</body>
+</html>
